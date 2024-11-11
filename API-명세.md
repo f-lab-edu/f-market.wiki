@@ -30,7 +30,7 @@
 * 장바구니 담기: `POST` /api/v1/cart/add
 * 장바구니 제거: `DELETE` /api/v1/cart/remove
 
-#상품상세
+# 상품상세
 * 상품 정보 가져오기: `GET` /api/v1/products/{productId}
 * 상품 리뷰 작성하기: `POST` /api/v1/products/{productId}/reviews
 
