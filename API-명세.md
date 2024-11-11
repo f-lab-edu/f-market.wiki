@@ -1,3 +1,14 @@
+# 공통 응답 객체
+
+| 필드명      | 타입          | 설명              |
+| ----------- | ------------- | ---------------- |
+| success     | `boolean`     | 요청 성공 여부    |
+| data        | `T`           | 응답 데이터      |
+| message     | `String`      | 메시지           |
+| statusCode  | `int`         | HTTP 상태 코드   |
+
+***
+
 # 회원관리(개인)
 * 개인 회원가입: `POST` /api/v1/user/signup
 * 회원 정보 수정: `PUT` /api/v1/user/update
