@@ -358,14 +358,124 @@ POST /api/v1/orders/1001/payment
 
 # 상품 등록 및 관리
 * 상품 리스트 조회: `GET` /api/v1/seller/products
+> Request
+```
+GET /api/v1/seller/products?page=1&size=10
+```
+
+>Response
+```
+{
+  "page": 1,
+  "size": 10,
+  "total_pages": 5,
+  "total_products": 1,
+  "products": [
+    {
+      "id": 1,
+      "description": "제품1",
+      "thumbnail": "http://naver.com/thumbnail.jpg",
+      "created_at": "2024-11-11T12:00:00Z",
+      "updated_at": "2024-11-11T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "description": "제품2",
+      "thumbnail": "http://naver.com/thumbnail2.jpg",
+      "created_at": "2024-11-10T12:00:00Z",
+      "updated_at": "2024-11-11T12:00:00Z"
+    }
+  ]
+}
+```
+
 * 상품 등록하기: `POST` /api/v1/seller/products
+```
+POST /api/v1/seller/products
+
+{
+  "description": "제품 설명",
+  "thumbnail": "http://naver.com/thumbnail.jpg",
+  "catalog": "카탈로그 데이터",
+  "options": [
+    {
+      "option_name": "64GB",
+      "origin_price": 500000.00,
+      "sale_price": 450000.00
+    },
+    {
+      "option_name": "128GB",
+      "origin_price": 600000.00,
+      "sale_price": 550000.00
+    }
+  ]
+}
+
+```
+
+
 * 상품 수정하기: `PUT` /api/v1/seller/products/{productId}
+```
+PUT /api/v1/seller/products/3
+
+{
+  "description": "제품 설명 수정",
+  "thumbnail": "http://naver.com/thumbnail.jpg",
+  "catalog": "카탈로그 수정",
+  "options": [
+    {
+      "option_name": "64GB",
+      "origin_price": 600000.00,
+      "sale_price": 550000.00
+    },
+    {
+      "option_name": "128GB",
+      "origin_price": 500000.00,
+      "sale_price": 350000.00
+    }
+  ]
+}
+```
+
 * 상품 상세 조회하기: `GET` /api/v1/seller/products/{productId}
 
+> Request
+```
+GET /api/v1/seller/products/3
+```
+> Response
+
+```
+{
+  "description": "제품 설명 수정",
+  "thumbnail": "http://naver.com/thumbnail.jpg",
+  "catalog": "카탈로그 수정",
+  "options": [
+    {
+      "option_name": "64GB",
+      "origin_price": 600000.00,
+      "sale_price": 550000.00
+    },
+    {
+      "option_name": "128GB",
+      "origin_price": 500000.00,
+      "sale_price": 350000.00
+    }
+  ]
+}
+
+```
+
 # 재고관리
+
 * 상품별 재고 관리 조회: `GET` /api/v1/seller/products/{productId}/inventory
+
+
 * 상품별 재고 관리 수정: `PUT` /api/v1/seller/products/{productId}/inventory
 
+
 # 판매자 주문 관리
+
 * 주문 리스트 조회: `GET` /api/v1/seller/orders
+
 * 주문 상태 업데이트: `PUT` /api/v1/seller/orders/{orderId}/status
