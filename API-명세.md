@@ -501,5 +501,79 @@ PUT /api/v1/seller/products/3/inventory
 # 판매자 주문 관리
 
 * 주문 리스트 조회: `GET` /api/v1/seller/orders
+> Request
+```
+GET /api/v1/seller/orders?status=PENDING&page=1&pageSize=10
+```
+
+> Response
+
+```
+{
+  "page": 1,
+  "size": 10,
+  "total_pages": 5,
+  "total_orders": 50,
+  "orders": [
+    {
+      "id": 1,
+      "userId": 101,
+      "orderDate": "2024-11-12T12:34:56Z",
+      "status": "PENDING",
+      "totalAmount": 150.75,
+      "createdAt": "2024-11-12T12:34:56Z",
+      "updatedAt": "2024-11-12T12:34:56Z",
+      "orderDetails": [
+        {
+          "id": 1001,
+          "productOptionId": 201,
+          "quantity": 2,
+          "price": 50.25,
+          "createdAt": "2024-11-12T12:34:56Z",
+          "updatedAt": "2024-11-12T12:34:56Z"
+        },
+        {
+          "id": 1002,
+          "productOptionId": 202,
+          "quantity": 1,
+          "price": 50.25,
+          "createdAt": "2024-11-12T12:34:56Z",
+          "updatedAt": "2024-11-12T12:34:56Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 102,
+      "orderDate": "2024-11-12T14:56:23Z",
+      "status": "COMPLETED",
+      "totalAmount": 250.00,
+      "createdAt": "2024-11-12T14:56:23Z",
+      "updatedAt": "2024-11-12T15:00:00Z",
+      "orderDetails": [
+        {
+          "id": 1003,
+          "productOptionId": 203,
+          "quantity": 5,
+          "price": 50.00,
+          "createdAt": "2024-11-12T14:56:23Z",
+          "updatedAt": "2024-11-12T14:56:23Z"
+        }
+      ]
+    }
+  ]
+}
+```
+
 
 * 주문 상태 업데이트: `PUT` /api/v1/seller/orders/{orderId}/status
+
+> request
+```
+PUT /api/v1/seller/orders/1/status
+
+{
+  "status": "COMPLETED"
+}
+
+```
