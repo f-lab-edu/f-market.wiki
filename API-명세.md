@@ -11,19 +11,120 @@
 
 # 회원관리(개인)
 * 개인 회원가입: `POST` /api/v1/user/signup
+
+> Request
+```
+{
+  "login_id": "testUser",
+  "password": "1234",
+  "name": "김도윤",
+  "email": "test@example.com",
+  "phone_number": "010-1234-5678"
+}
+```
+
+
+
 * 회원 정보 수정: `PUT` /api/v1/user/update
+
+> Request
+```
+{
+  "user_id": 1,
+  "name": "김지성",
+  "email": "updateTest@example.com",
+  "phone_number": "010-9876-5432"
+}
+```
+
 
 # 회원관리(판매자)
 * 판매 회원가입: `POST` /api/v1/seller/signup
-* 판매자 스토어 정보 수정: `PUT` /api/v1/seller/update
+> Request
 
+```
+{
+  "login_id": "storeUser",
+  "password": "4321",
+  "name": "jisung",
+  "email": "asdf@example.com",
+  "phone_number": "010-1122-3344",
+  "store_name": "이상상점",
+  "business_number": "123-45-67890",
+  "logo_url": "https://naver.com/logo.png",
+  "description": "상점 설명입니다"
+}
+
+```
+
+
+* 판매자 스토어 정보 수정: `PUT` /api/v1/seller/update
+> Request
+```
+{
+  "user_id": 2,
+  "store_name": "상점명 수정 테스트",
+  "business_number": "987-65-43210",
+  "logo_url": "https://naver.com/new-logo.png",
+  "description": "상점 디스크립션 수정"
+}
+```
 
 # 로그인
 * 개인 회원 로그인: `POST` /api/v1/user/login
+> Request
+```
+{
+  "login_id": "testUser",
+  "password": "1234"
+}
+```
+
+
 * 사업자 로그인: `POST` /api/v1/seller/login
+> Request
+```
+{
+  "login_id": "storeUser",
+  "password": "1234"
+}
+```
 
 # 상품검색
 * 키워드 검색: `GET` /api/v1/products/search
+
+> Request
+```
+GET /api/v1/products/search?query=electronics&page=1&size=10
+```
+
+> Response
+```
+{
+  "page": 1,
+  "size": 10,
+  "total_pages": 5,
+  "total_products": 1,
+  "products": [
+    {
+      "id": 1,
+      "description": "새우깡",
+      "thumbnail": "https://naver.com/images/product1.png",
+      "created_at": "2024-11-12T10:00:00Z",
+      "updated_at": "2024-11-12T11:00:00Z",
+      "options": [
+        {
+          "id": 1001,
+          "option_name": "1박스",
+          "origin_price": 500.00,
+          "sale_price": 450.00
+        }
+      ]
+    }
+  ]
+}
+```
+
 * 카테고리 검색: `GET` /api/v1/products/category
 
 # 장바구니
