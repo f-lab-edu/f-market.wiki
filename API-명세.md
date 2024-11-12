@@ -323,7 +323,38 @@ GET /api/v1/orders/1001
 
 # 주문하기
 * 주문하기: `POST` /api/v1/orders
+> Request
+```
+{
+  "user_id": 1,
+  "order_items": [
+    {
+      "product_option_id": 3001,
+      "quantity": 2
+    },
+    {
+      "product_option_id": 3002,
+      "quantity": 1
+    }
+  ]
+}
+```
+
 * 결제 처리: `POST` /api/v1/orders/{orderId}/payment
+> Request
+```
+POST /api/v1/orders/1001/payment
+
+{
+  "user_id": 1,
+  "amount": 150000.00,
+  "payment_method": "CARD",
+  "transaction_id": "TRANS123456789"
+}
+```
+
+
+
 
 # 상품 등록 및 관리
 * 상품 리스트 조회: `GET` /api/v1/seller/products
