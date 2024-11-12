@@ -127,9 +127,61 @@ GET /api/v1/products/search?query=electronics&page=1&size=10
 
 * 카테고리 검색: `GET` /api/v1/products/category
 
+> Request
+```
+GET /api/v1/products/category
+```
+
+> Response
+```
+{
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "의류",
+      "parent_id": null,
+      "description": "의류",
+      "created_at": "2024-11-12T10:00:00Z",
+      "updated_at": "2024-11-12T11:00:00Z",
+      "subcategories": [
+        {
+          "category_id": 2,
+          "category_name": "브랜드 의류",
+          "parent_id": 1,
+          "description": "Smartphones and feature phones",
+          "created_at": "2024-11-12T10:00:00Z",
+          "updated_at": "2024-11-12T11:00:00Z"
+        },
+        {
+          "category_id": 3,
+          "category_name": "일반의",
+          "parent_id": 1,
+          "description": "Personal and gaming laptops",
+          "created_at": "2024-11-12T10:00:00Z",
+          "updated_at": "2024-11-12T11:00:00Z"
+        }
+      ]
+    }
+  ]
+}
+```
+
 # 장바구니
 * 장바구니 담기: `POST` /api/v1/cart/add
-* 장바구니 제거: `DELETE` /api/v1/cart/remove
+> Request
+```
+{
+  "user_id": 1,
+  "product_option_id": 1001,
+  "quantity": 2
+}
+```
+
+* 장바구니 제거: `DELETE` /api/v1/cart/remove/{cart_detail_id}
+> Request
+```
+DELETE /api/v1/cart/remove/1
+```
 
 # 상품상세
 * 상품 정보 가져오기: `GET` /api/v1/products/{productId}
