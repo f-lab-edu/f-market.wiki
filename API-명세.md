@@ -110,8 +110,8 @@ GET /api/v1/products/search?query=electronics&page=1&size=10
       "id": 1,
       "description": "새우깡",
       "thumbnail": "https://naver.com/images/product1.png",
-      "created_at": "2024-11-12T10:00:00Z",
-      "updated_at": "2024-11-12T11:00:00Z",
+      "created_at": "2024-11-11T10:00:00Z",
+      "updated_at": "2024-11-11T11:00:00Z",
       "options": [
         {
           "id": 1001,
@@ -141,24 +141,24 @@ GET /api/v1/products/category
       "category_name": "의류",
       "parent_id": null,
       "description": "의류",
-      "created_at": "2024-11-12T10:00:00Z",
-      "updated_at": "2024-11-12T11:00:00Z",
+      "created_at": "2024-11-11T10:00:00Z",
+      "updated_at": "2024-11-11T11:00:00Z",
       "subcategories": [
         {
           "category_id": 2,
           "category_name": "브랜드 의류",
           "parent_id": 1,
           "description": "Smartphones and feature phones",
-          "created_at": "2024-11-12T10:00:00Z",
-          "updated_at": "2024-11-12T11:00:00Z"
+          "created_at": "2024-11-11T10:00:00Z",
+          "updated_at": "2024-11-11T11:00:00Z"
         },
         {
           "category_id": 3,
           "category_name": "일반의",
           "parent_id": 1,
           "description": "Personal and gaming laptops",
-          "created_at": "2024-11-12T10:00:00Z",
-          "updated_at": "2024-11-12T11:00:00Z"
+          "created_at": "2024-11-11T10:00:00Z",
+          "updated_at": "2024-11-11T11:00:00Z"
         }
       ]
     }
@@ -185,13 +185,66 @@ DELETE /api/v1/cart/remove/1
 
 # 상품상세
 * 상품 정보 가져오기: `GET` /api/v1/products/{productId}
+> Request
+```
+GET /api/v1/products/101
+```
+
+> Response
+```
+{
+  "id": 101,
+  "description": "핸드폰",
+  "thumbnail": "https://naver.com/images/product1.png",
+  "catalog": " 카탈로그",
+  "created_at": "2024-11-11T10:00:00Z",
+  "updated_at": "2024-11-11T11:00:00Z",
+  "options": [
+    {
+      "id": 1001,
+      "option_name": "128GB",
+      "origin_price": 500000.00,
+      "sale_price": 450000.00
+    },
+    {
+      "id": 1002,
+      "option_name": "256GB",
+      "origin_price": 600000.00,
+      "sale_price": 550000.00
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": 1,
+      "rating": 4,
+      "review_text": "좋습니다",
+      "user_id": 1,
+      "created_at": "2024-11-11T13:00:00Z"
+    }
+  ]
+}
+
+```
+
 * 상품 리뷰 작성하기: `POST` /api/v1/products/{productId}/reviews
+
+> Request
+```
+{
+  "product_id": 101,
+  "rating": 4,
+  "review_text": "좋은 제품입니다!",
+  "created_at": "2024-11-11T11:00:00Z"
+}
+```
 
 # 주문 내역 관리
 * 주문 내역 리스트 보기: `GET` /api/v1/orders
 * 주문 취소하기: `POST` /api/v1/orders/{orderId}/cancel
 * 주문 확정하기: `POST` /api/v1/orders/{orderId}/confirm
 * 주문 상세 내역 조회: `GET` /api/v1/orders/{orderId}
+
+
 
 # 주문하기
 * 주문하기: `POST` /api/v1/orders/place
