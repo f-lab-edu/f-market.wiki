@@ -470,8 +470,32 @@ GET /api/v1/seller/products/3
 
 * 상품별 재고 관리 조회: `GET` /api/v1/seller/products/{productId}/inventory
 
+> Request
+```
+GET /api/v1/seller/products/3/inventory
+```
+
+> Response
+```
+{
+  "productId": 3,
+  "inventory": {
+    "id": 1,
+    "quantity": 150,
+    "created_at": "2024-11-12T12:00:00Z",
+    "updated_at": "2024-11-12T12:00:00Z",
+    "deleted_at": null
+  }
+}
+```
 
 * 상품별 재고 관리 수정: `PUT` /api/v1/seller/products/{productId}/inventory
+
+> Request
+
+```
+PUT /api/v1/seller/products/3/inventory
+```
 
 
 # 판매자 주문 관리
