@@ -240,14 +240,89 @@ GET /api/v1/products/101
 
 # 주문 내역 관리
 * 주문 내역 리스트 보기: `GET` /api/v1/orders
+> Request
+```
+GET /api/v1/orders
+```
+
+> Response
+```
+[
+  {
+    "id": 1001,
+    "user_id": 1,
+    "order_date": "2024-11-11T12:00:00Z",
+    "status": "PENDING",
+    "total_amount": 150000.00,
+    "created_at": "2024-11-11T12:00:00Z",
+    "updated_at": "2024-11-11T12:00:00Z"
+  },
+  {
+    "id": 1002,
+    "user_id": 1,
+    "order_date": "2024-11-10T09:00:00Z",
+    "status": "COMPLETED",
+    "total_amount": 200000.00,
+    "created_at": "2024-11-10T09:00:00Z",
+    "updated_at": "2024-11-10T11:00:00Z"
+  }
+]
+```
+
 * 주문 취소하기: `POST` /api/v1/orders/{orderId}/cancel
+> Request
+```
+POST /api/v1/orders/1001/cancel
+```
+
 * 주문 확정하기: `POST` /api/v1/orders/{orderId}/confirm
+> Request
+```
+POST /api/v1/orders/1001/confirm
+```
+
+
 * 주문 상세 내역 조회: `GET` /api/v1/orders/{orderId}
 
+> Request
+```
+GET /api/v1/orders/1001
+```
+
+> Response
+```
+{
+  "id": 1001,
+  "user_id": 1,
+  "order_date": "2024-11-11T12:00:00Z",
+  "status": "PENDING",
+  "total_amount": 150000.00,
+  "created_at": "2024-11-11T12:00:00Z",
+  "updated_at": "2024-11-11T12:00:00Z",
+  "order_details": [
+    {
+      "id": 2001,
+      "product_option_id": 3001,
+      "quantity": 2,
+      "price": 5000.00,
+      "created_at": "2024-11-12T11:00:00Z",
+      "updated_at": "2024-11-12T11:00:00Z"
+    },
+    {
+      "id": 2002,
+      "product_option_id": 3002,
+      "quantity": 1,
+      "price": 5000.00,
+      "created_at": "2024-11-12T12:00:00Z",
+      "updated_at": "2024-11-12T12:00:00Z"
+    }
+  ]
+}
+```
 
 
 # 주문하기
-* 주문하기: `POST` /api/v1/orders/place
+* 주문하기: `POST` /api/v1/orders
 * 결제 처리: `POST` /api/v1/orders/{orderId}/payment
 
 # 상품 등록 및 관리
