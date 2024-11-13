@@ -153,7 +153,7 @@ GET /api/v1/products/category
           "updatedAt": "2024-11-11T11:00:00"
         },
         {
-          "category_id": 3,
+          "categoryId": 3,
           "categoryName": "일반의",
           "parentId": 1,
           "description": "Personal and gaming laptops",
