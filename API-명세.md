@@ -110,8 +110,8 @@ GET /api/v1/products/search?query=새우깡&page=1&size=10
       "id": 1,
       "description": "새우깡",
       "thumbnail": "https://naver.com/images/product1.png",
-      "createdAt": "2024-11-11T10:00:00Z",
-      "updatedAt": "2024-11-11T11:00:00Z",
+      "createdAt": "2024-11-11T10:00:00",
+      "updatedAt": "2024-11-11T11:00:00",
       "options": [
         {
           "id": 1001,
@@ -141,24 +141,24 @@ GET /api/v1/products/category
       "categoryName": "의류",
       "parentId": null,
       "description": "의류",
-      "createdAt": "2024-11-11T10:00:00Z",
-      "updatedAt": "2024-11-11T11:00:00Z",
+      "createdAt": "2024-11-11T10:00:00",
+      "updatedAt": "2024-11-11T11:00:00",
       "subcategories": [
         {
           "categoryId": 2,
           "categoryName": "브랜드 의류",
           "parentId": 1,
-          "description": "Smartphones and feature phones",
-          "createdAt": "2024-11-11T10:00:00Z",
-          "updatedAt": "2024-11-11T11:00:00Z"
+          "description": "후아유 의류",
+          "createdAt": "2024-11-11T10:00:00",
+          "updatedAt": "2024-11-11T11:00:00"
         },
         {
           "category_id": 3,
           "categoryName": "일반의",
           "parentId": 1,
           "description": "Personal and gaming laptops",
-          "createdAt": "2024-11-11T10:00:00Z",
-          "updatedAt": "2024-11-11T11:00:00Z"
+          "createdAt": "2024-11-11T10:00:00",
+          "updatedAt": "2024-11-11T11:00:00"
         }
       ]
     }
@@ -197,8 +197,8 @@ GET /api/v1/products/101
   "description": "핸드폰",
   "thumbnail": "https://naver.com/images/product1.png",
   "catalog": " 카탈로그",
-  "createdAt": "2024-11-11T10:00:00Z",
-  "updatedAt": "2024-11-11T11:00:00Z",
+  "createdAt": "2024-11-11T10:00:00",
+  "updatedAt": "2024-11-11T11:00:00",
   "options": [
     {
       "id": 1001,
@@ -219,7 +219,7 @@ GET /api/v1/products/101
       "rating": 4,
       "reviewText": "좋습니다",
       "userId": 1,
-      "createdAt": "2024-11-11T13:00:00Z"
+      "createdAt": "2024-11-11T13:00:00"
     }
   ]
 }
@@ -234,7 +234,7 @@ GET /api/v1/products/101
   "productId": 101,
   "rating": 4,
   "reviewText": "좋은 제품입니다!",
-  "createdAt": "2024-11-11T11:00:00Z"
+  "createdAt": "2024-11-11T11:00:00"
 }
 ```
 
@@ -251,20 +251,20 @@ GET /api/v1/orders
   {
     "id": 1001,
     "userId": 1,
-    "orderDate": "2024-11-11T12:00:00Z",
+    "orderDate": "2024-11-11T12:00:00",
     "status": "PENDING",
     "totalAmount": 150000.00,
-    "createdAt": "2024-11-11T12:00:00Z",
-    "updatedAt": "2024-11-11T12:00:00Z"
+    "createdAt": "2024-11-11T12:00:00",
+    "updatedAt": "2024-11-11T12:00:00"
   },
   {
     "id": 1002,
     "userId": 1,
-    "orderDate": "2024-11-10T09:00:00Z",
+    "orderDate": "2024-11-10T09:00:00",
     "status": "COMPLETED",
     "totalAmount": 200000.00,
-    "createdAt": "2024-11-10T09:00:00Z",
-    "updatedAt": "2024-11-10T11:00:00Z"
+    "createdAt": "2024-11-10T09:00:00",
+    "updatedAt": "2024-11-10T11:00:00"
   }
 ]
 ```
@@ -294,27 +294,27 @@ GET /api/v1/orders/1001
 {
   "id": 1001,
   "userId": 1,
-  "orderDate": "2024-11-11T12:00:00Z",
+  "orderDate": "2024-11-11T12:00:00",
   "status": "PENDING",
   "totalAmount": 150000.00,
-  "createdAt": "2024-11-11T12:00:00Z",
-  "updatedAt": "2024-11-11T12:00:00Z",
+  "createdAt": "2024-11-11T12:00:00",
+  "updatedAt": "2024-11-11T12:00:00",
   "order_details": [
     {
       "id": 2001,
       "productOptionId": 3001,
       "quantity": 2,
       "price": 5000.00,
-      "createdAt": "2024-11-12T11:00:00Z",
-      "updatedAt": "2024-11-12T11:00:00Z"
+      "createdAt": "2024-11-12T11:00:00",
+      "updatedAt": "2024-11-12T11:00:00"
     },
     {
       "id": 2002,
       "productOptionId": 3002,
       "quantity": 1,
       "price": 5000.00,
-      "createdAt": "2024-11-12T12:00:00Z",
-      "updatedAt": "2024-11-12T12:00:00Z"
+      "createdAt": "2024-11-12T12:00:00",
+      "updatedAt": "2024-11-12T12:00:00"
     }
   ]
 }
@@ -375,15 +375,15 @@ GET /api/v1/seller/products?page=1&size=10
       "id": 1,
       "description": "제품1",
       "thumbnail": "http://naver.com/thumbnail.jpg",
-      "createdAt": "2024-11-11T12:00:00Z",
-      "updatedAt": "2024-11-11T12:00:00Z"
+      "createdAt": "2024-11-11T12:00:00",
+      "updatedAt": "2024-11-11T12:00:00"
     },
     {
       "id": 2,
       "description": "제품2",
       "thumbnail": "http://naver.com/thumbnail2.jpg",
-      "createdAt": "2024-11-10T12:00:00Z",
-      "updatedAt": "2024-11-11T12:00:00Z"
+      "createdAt": "2024-11-10T12:00:00",
+      "updatedAt": "2024-11-11T12:00:00"
     }
   ]
 }
@@ -482,8 +482,8 @@ GET /api/v1/seller/products/3/inventory
   "inventory": {
     "id": 1,
     "quantity": 150,
-    "createdAt": "2024-11-12T12:00:00Z",
-    "updatedAt": "2024-11-12T12:00:00Z",
+    "createdAt": "2024-11-12T12:00:00",
+    "updatedAt": "2024-11-12T12:00:00",
     "deletedAt": null
   }
 }
@@ -545,19 +545,19 @@ GET /api/v1/seller/orders?status=PENDING&page=1&pageSize=10
     {
       "id": 2,
       "userId": 102,
-      "orderDate": "2024-11-12T14:56:23Z",
+      "orderDate": "2024-11-12T14:56:23",
       "status": "COMPLETED",
       "totalAmount": 250.00,
-      "createdAt": "2024-11-12T14:56:23Z",
-      "updatedAt": "2024-11-12T15:00:00Z",
+      "createdAt": "2024-11-12T14:56:23",
+      "updatedAt": "2024-11-12T15:00:00",
       "orderDetails": [
         {
           "id": 1003,
           "productOptionId": 203,
           "quantity": 5,
           "price": 50.00,
-          "createdAt": "2024-11-12T14:56:23Z",
-          "updatedAt": "2024-11-12T14:56:23Z"
+          "createdAt": "2024-11-12T14:56:23",
+          "updatedAt": "2024-11-12T14:56:23"
         }
       ]
     }
