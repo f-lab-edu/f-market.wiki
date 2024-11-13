@@ -15,11 +15,11 @@
 > Request
 ```
 {
-  "login_id": "testUser",
+  "loginId": "testUser",
   "password": "1234",
   "name": "김도윤",
   "email": "test@example.com",
-  "phone_number": "010-1234-5678"
+  "phoneNumber": "010-1234-5678"
 }
 ```
 
@@ -30,10 +30,10 @@
 > Request
 ```
 {
-  "user_id": 1,
+  "userId": 1,
   "name": "김지성",
   "email": "updateTest@example.com",
-  "phone_number": "010-9876-5432"
+  "phoneNumber": "010-9876-5432"
 }
 ```
 
@@ -44,14 +44,14 @@
 
 ```
 {
-  "login_id": "storeUser",
+  "loginId": "storeUser",
   "password": "4321",
   "name": "jisung",
   "email": "asdf@example.com",
-  "phone_number": "010-1122-3344",
-  "store_name": "이상상점",
-  "business_number": "123-45-67890",
-  "logo_url": "https://naver.com/logo.png",
+  "phoneNumber": "010-1122-3344",
+  "storeName": "이상상점",
+  "businessNumber": "123-45-67890",
+  "logoUrl": "https://naver.com/logo.png",
   "description": "상점 설명입니다"
 }
 
@@ -62,10 +62,10 @@
 > Request
 ```
 {
-  "user_id": 2,
-  "store_name": "상점명 수정 테스트",
-  "business_number": "987-65-43210",
-  "logo_url": "https://naver.com/new-logo.png",
+  "userId": 2,
+  "storeName": "상점명 수정 테스트",
+  "businessNumber": "987-65-43210",
+  "logoUrl": "https://naver.com/new-logo.png",
   "description": "상점 디스크립션 수정"
 }
 ```
@@ -75,7 +75,7 @@
 > Request
 ```
 {
-  "login_id": "testUser",
+  "loginId": "testUser",
   "password": "1234"
 }
 ```
@@ -85,7 +85,7 @@
 > Request
 ```
 {
-  "login_id": "storeUser",
+  "loginId": "storeUser",
   "password": "1234"
 }
 ```
@@ -95,7 +95,7 @@
 
 > Request
 ```
-GET /api/v1/products/search?query=electronics&page=1&size=10
+GET /api/v1/products/search?query=새우깡&page=1&size=10
 ```
 
 > Response
@@ -110,14 +110,14 @@ GET /api/v1/products/search?query=electronics&page=1&size=10
       "id": 1,
       "description": "새우깡",
       "thumbnail": "https://naver.com/images/product1.png",
-      "created_at": "2024-11-11T10:00:00Z",
-      "updated_at": "2024-11-11T11:00:00Z",
+      "createdAt": "2024-11-11T10:00:00Z",
+      "updatedAt": "2024-11-11T11:00:00Z",
       "options": [
         {
           "id": 1001,
-          "option_name": "1박스",
-          "origin_price": 500.00,
-          "sale_price": 450.00
+          "optionName": "1박스",
+          "originPrice": 500.00,
+          "salePrice": 450.00
         }
       ]
     }
@@ -137,28 +137,28 @@ GET /api/v1/products/category
 {
   "categories": [
     {
-      "category_id": 1,
-      "category_name": "의류",
-      "parent_id": null,
+      "categoryId": 1,
+      "categoryName": "의류",
+      "parentId": null,
       "description": "의류",
-      "created_at": "2024-11-11T10:00:00Z",
-      "updated_at": "2024-11-11T11:00:00Z",
+      "createdAt": "2024-11-11T10:00:00Z",
+      "updatedAt": "2024-11-11T11:00:00Z",
       "subcategories": [
         {
-          "category_id": 2,
-          "category_name": "브랜드 의류",
-          "parent_id": 1,
+          "categoryId": 2,
+          "categoryName": "브랜드 의류",
+          "parentId": 1,
           "description": "Smartphones and feature phones",
-          "created_at": "2024-11-11T10:00:00Z",
-          "updated_at": "2024-11-11T11:00:00Z"
+          "createdAt": "2024-11-11T10:00:00Z",
+          "updatedAt": "2024-11-11T11:00:00Z"
         },
         {
           "category_id": 3,
-          "category_name": "일반의",
-          "parent_id": 1,
+          "categoryName": "일반의",
+          "parentId": 1,
           "description": "Personal and gaming laptops",
-          "created_at": "2024-11-11T10:00:00Z",
-          "updated_at": "2024-11-11T11:00:00Z"
+          "createdAt": "2024-11-11T10:00:00Z",
+          "updatedAt": "2024-11-11T11:00:00Z"
         }
       ]
     }
@@ -171,8 +171,8 @@ GET /api/v1/products/category
 > Request
 ```
 {
-  "user_id": 1,
-  "product_option_id": 1001,
+  "userId": 1,
+  "productOptionId": 1001,
   "quantity": 2
 }
 ```
@@ -197,29 +197,29 @@ GET /api/v1/products/101
   "description": "핸드폰",
   "thumbnail": "https://naver.com/images/product1.png",
   "catalog": " 카탈로그",
-  "created_at": "2024-11-11T10:00:00Z",
-  "updated_at": "2024-11-11T11:00:00Z",
+  "createdAt": "2024-11-11T10:00:00Z",
+  "updatedAt": "2024-11-11T11:00:00Z",
   "options": [
     {
       "id": 1001,
-      "option_name": "128GB",
-      "origin_price": 500000.00,
-      "sale_price": 450000.00
+      "optionName": "128GB",
+      "originPrice": 500000.00,
+      "salePrice": 450000.00
     },
     {
       "id": 1002,
-      "option_name": "256GB",
-      "origin_price": 600000.00,
-      "sale_price": 550000.00
+      "optionName": "256GB",
+      "originPrice": 600000.00,
+      "salePrice": 550000.00
     }
   ],
   "reviews": [
     {
-      "review_id": 1,
+      "reviewId": 1,
       "rating": 4,
-      "review_text": "좋습니다",
-      "user_id": 1,
-      "created_at": "2024-11-11T13:00:00Z"
+      "reviewText": "좋습니다",
+      "userId": 1,
+      "createdAt": "2024-11-11T13:00:00Z"
     }
   ]
 }
@@ -231,10 +231,10 @@ GET /api/v1/products/101
 > Request
 ```
 {
-  "product_id": 101,
+  "productId": 101,
   "rating": 4,
-  "review_text": "좋은 제품입니다!",
-  "created_at": "2024-11-11T11:00:00Z"
+  "reviewText": "좋은 제품입니다!",
+  "createdAt": "2024-11-11T11:00:00Z"
 }
 ```
 
@@ -250,21 +250,21 @@ GET /api/v1/orders
 [
   {
     "id": 1001,
-    "user_id": 1,
-    "order_date": "2024-11-11T12:00:00Z",
+    "userId": 1,
+    "orderDate": "2024-11-11T12:00:00Z",
     "status": "PENDING",
-    "total_amount": 150000.00,
-    "created_at": "2024-11-11T12:00:00Z",
-    "updated_at": "2024-11-11T12:00:00Z"
+    "totalAmount": 150000.00,
+    "createdAt": "2024-11-11T12:00:00Z",
+    "updatedAt": "2024-11-11T12:00:00Z"
   },
   {
     "id": 1002,
-    "user_id": 1,
-    "order_date": "2024-11-10T09:00:00Z",
+    "userId": 1,
+    "orderDate": "2024-11-10T09:00:00Z",
     "status": "COMPLETED",
-    "total_amount": 200000.00,
-    "created_at": "2024-11-10T09:00:00Z",
-    "updated_at": "2024-11-10T11:00:00Z"
+    "totalAmount": 200000.00,
+    "createdAt": "2024-11-10T09:00:00Z",
+    "updatedAt": "2024-11-10T11:00:00Z"
   }
 ]
 ```
@@ -293,28 +293,28 @@ GET /api/v1/orders/1001
 ```
 {
   "id": 1001,
-  "user_id": 1,
-  "order_date": "2024-11-11T12:00:00Z",
+  "userId": 1,
+  "orderDate": "2024-11-11T12:00:00Z",
   "status": "PENDING",
-  "total_amount": 150000.00,
-  "created_at": "2024-11-11T12:00:00Z",
-  "updated_at": "2024-11-11T12:00:00Z",
+  "totalAmount": 150000.00,
+  "createdAt": "2024-11-11T12:00:00Z",
+  "updatedAt": "2024-11-11T12:00:00Z",
   "order_details": [
     {
       "id": 2001,
-      "product_option_id": 3001,
+      "productOptionId": 3001,
       "quantity": 2,
       "price": 5000.00,
-      "created_at": "2024-11-12T11:00:00Z",
-      "updated_at": "2024-11-12T11:00:00Z"
+      "createdAt": "2024-11-12T11:00:00Z",
+      "updatedAt": "2024-11-12T11:00:00Z"
     },
     {
       "id": 2002,
-      "product_option_id": 3002,
+      "productOptionId": 3002,
       "quantity": 1,
       "price": 5000.00,
-      "created_at": "2024-11-12T12:00:00Z",
-      "updated_at": "2024-11-12T12:00:00Z"
+      "createdAt": "2024-11-12T12:00:00Z",
+      "updatedAt": "2024-11-12T12:00:00Z"
     }
   ]
 }
@@ -326,14 +326,14 @@ GET /api/v1/orders/1001
 > Request
 ```
 {
-  "user_id": 1,
-  "order_items": [
+  "userId": 1,
+  "orderItems": [
     {
-      "product_option_id": 3001,
+      "productOptionId": 3001,
       "quantity": 2
     },
     {
-      "product_option_id": 3002,
+      "productOptionId": 3002,
       "quantity": 1
     }
   ]
@@ -346,10 +346,10 @@ GET /api/v1/orders/1001
 POST /api/v1/orders/1001/payment
 
 {
-  "user_id": 1,
+  "userId": 1,
   "amount": 150000.00,
-  "payment_method": "CARD",
-  "transaction_id": "TRANS123456789"
+  "paymentMethod": "CARD",
+  "transactionId": "TRANS123456789"
 }
 ```
 
@@ -375,15 +375,15 @@ GET /api/v1/seller/products?page=1&size=10
       "id": 1,
       "description": "제품1",
       "thumbnail": "http://naver.com/thumbnail.jpg",
-      "created_at": "2024-11-11T12:00:00Z",
-      "updated_at": "2024-11-11T12:00:00Z"
+      "createdAt": "2024-11-11T12:00:00Z",
+      "updatedAt": "2024-11-11T12:00:00Z"
     },
     {
       "id": 2,
       "description": "제품2",
       "thumbnail": "http://naver.com/thumbnail2.jpg",
-      "created_at": "2024-11-10T12:00:00Z",
-      "updated_at": "2024-11-11T12:00:00Z"
+      "createdAt": "2024-11-10T12:00:00Z",
+      "updatedAt": "2024-11-11T12:00:00Z"
     }
   ]
 }
@@ -399,14 +399,14 @@ POST /api/v1/seller/products
   "catalog": "카탈로그 데이터",
   "options": [
     {
-      "option_name": "64GB",
-      "origin_price": 500000.00,
-      "sale_price": 450000.00
+      "optionName": "64GB",
+      "originPrice": 500000.00,
+      "salePrice": 450000.00
     },
     {
-      "option_name": "128GB",
-      "origin_price": 600000.00,
-      "sale_price": 550000.00
+      "optionName": "128GB",
+      "originPrice": 600000.00,
+      "salePrice": 550000.00
     }
   ]
 }
@@ -424,14 +424,14 @@ PUT /api/v1/seller/products/3
   "catalog": "카탈로그 수정",
   "options": [
     {
-      "option_name": "64GB",
-      "origin_price": 600000.00,
-      "sale_price": 550000.00
+      "optionName": "64GB",
+      "originPrice": 600000.00,
+      "salePrice": 550000.00
     },
     {
-      "option_name": "128GB",
-      "origin_price": 500000.00,
-      "sale_price": 350000.00
+      "optionName": "128GB",
+      "originPrice": 500000.00,
+      "salePrice": 350000.00
     }
   ]
 }
@@ -453,13 +453,13 @@ GET /api/v1/seller/products/3
   "options": [
     {
       "option_name": "64GB",
-      "origin_price": 600000.00,
-      "sale_price": 550000.00
+      "originPrice": 600000.00,
+      "salePrice": 550000.00
     },
     {
-      "option_name": "128GB",
-      "origin_price": 500000.00,
-      "sale_price": 350000.00
+      "optionName": "128GB",
+      "originPrice": 500000.00,
+      "salePrice": 350000.00
     }
   ]
 }
@@ -482,9 +482,9 @@ GET /api/v1/seller/products/3/inventory
   "inventory": {
     "id": 1,
     "quantity": 150,
-    "created_at": "2024-11-12T12:00:00Z",
-    "updated_at": "2024-11-12T12:00:00Z",
-    "deleted_at": null
+    "createdAt": "2024-11-12T12:00:00Z",
+    "updatedAt": "2024-11-12T12:00:00Z",
+    "deletedAt": null
   }
 }
 ```
