@@ -101,11 +101,7 @@ GET /api/v1/products/search?query=새우깡&page=1&size=10
 > Response
 ```
 {
-  "page": 1,
-  "size": 10,
-  "total_pages": 5,
-  "total_products": 1,
-  "products": [
+    "content": [
     {
       "id": 1,
       "description": "새우깡",
@@ -121,7 +117,32 @@ GET /api/v1/products/search?query=새우깡&page=1&size=10
         }
       ]
     }
-  ]
+  ],
+    "pageable": {
+        "pageNumber": 3,
+        "pageSize": 2,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "offset": 6,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalElements": 0,
+    "totalPages": 0,
+    "last": true,
+    "size": 2,
+    "number": 3,
+    "sort": {
+        "empty": true,
+        "sorted": false,
+        "unsorted": true
+    },
+    "first": false,
+    "numberOfElements": 0,
+    "empty": true
 }
 ```
 
@@ -365,12 +386,10 @@ GET /api/v1/seller/products?page=1&size=10
 
 >Response
 ```
+
+
 {
-  "page": 1,
-  "size": 10,
-  "total_pages": 5,
-  "total_products": 1,
-  "products": [
+   "content":"products": [
     {
       "id": 1,
       "description": "제품1",
@@ -385,8 +404,34 @@ GET /api/v1/seller/products?page=1&size=10
       "createdAt": "2024-11-10T12:00:00",
       "updatedAt": "2024-11-11T12:00:00"
     }
-  ]
+  ],
+    "pageable": {
+        "pageNumber": 3,
+        "pageSize": 2,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "offset": 6,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalElements": 0,
+    "totalPages": 0,
+    "last": true,
+    "size": 2,
+    "number": 3,
+    "sort": {
+        "empty": true,
+        "sorted": false,
+        "unsorted": true
+    },
+    "first": false,
+    "numberOfElements": 0,
+    "empty": true
 }
+
 ```
 
 * 상품 등록하기: `POST` /api/v1/seller/products
@@ -509,12 +554,10 @@ GET /api/v1/seller/orders?status=PENDING&page=1&pageSize=10
 > Response
 
 ```
+
+
 {
-  "page": 1,
-  "size": 10,
-  "total_pages": 5,
-  "total_orders": 50,
-  "orders": [
+    "content": [
     {
       "id": 1,
       "userId": 101,
@@ -561,7 +604,32 @@ GET /api/v1/seller/orders?status=PENDING&page=1&pageSize=10
         }
       ]
     }
-  ]
+  ],
+    "pageable": {
+        "pageNumber": 3,
+        "pageSize": 2,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "offset": 6,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalElements": 0,
+    "totalPages": 0,
+    "last": true,
+    "size": 2,
+    "number": 3,
+    "sort": {
+        "empty": true,
+        "sorted": false,
+        "unsorted": true
+    },
+    "first": false,
+    "numberOfElements": 0,
+    "empty": true
 }
 ```
 
