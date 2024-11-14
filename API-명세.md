@@ -198,7 +198,7 @@ GET /api/v1/products/category
 }
 ```
 
-* 장바구니 제거: `DELETE` /api/v1/cart/remove/{cart_detail_id}
+* 장바구니 제거: `DELETE` /api/v1/cart/remove/{cartDetailId}
 > Request
 ```
 DELETE /api/v1/cart/remove/1
@@ -320,7 +320,7 @@ GET /api/v1/orders/1001
   "totalAmount": 150000.00,
   "createdAt": "2024-11-11T12:00:00",
   "updatedAt": "2024-11-11T12:00:00",
-  "order_details": [
+  "orderDetails": [
     {
       "id": 2001,
       "productOptionId": 3001,
@@ -497,7 +497,7 @@ GET /api/v1/seller/products/3
   "catalog": "카탈로그 수정",
   "options": [
     {
-      "option_name": "64GB",
+      "optionName": "64GB",
       "originPrice": 600000.00,
       "salePrice": 550000.00
     },
