@@ -25,12 +25,11 @@
 
 
 
-* 회원 정보 수정: `PUT` /api/v1/user/update
+* 회원 정보 수정: `PUT` /api/v1/user/update/{userId}
 
 > Request
 ```
 {
-  "userId": 1,
   "name": "김지성",
   "email": "updateTest@example.com",
   "phoneNumber": "010-9876-5432"
