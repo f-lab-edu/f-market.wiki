@@ -57,34 +57,12 @@
 ```
 
 
-* 판매자 스토어 정보 수정: `PUT` /api/v1/seller/update
-> Request
-```
-{
-  "userId": 2,
-  "storeName": "상점명 수정 테스트",
-  "businessNumber": "987-65-43210",
-  "logoUrl": "https://naver.com/new-logo.png",
-  "description": "상점 디스크립션 수정"
-}
-```
-
 # 로그인
 * 개인 회원 로그인: `POST` /api/v1/user/login
 > Request
 ```
 {
   "loginId": "testUser",
-  "password": "1234"
-}
-```
-
-
-* 사업자 로그인: `POST` /api/v1/seller/login
-> Request
-```
-{
-  "loginId": "storeUser",
   "password": "1234"
 }
 ```
